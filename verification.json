@@ -1,0 +1,10 @@
+{
+  "slug": "powershell-basics",
+  "lessons": 24,
+  "modules": 8,
+  "nodeTests": 8,
+  "executionChecks": 99,
+  "sourceHash": "754c7f316bf23f9623798f3d04a5e4da0089fa2dbdeadb28735438f68df7ffe6",
+  "status": "passed",
+  "runtime": "native PowerShell 7"
+}
