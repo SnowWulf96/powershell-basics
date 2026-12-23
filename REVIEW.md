@@ -1,22 +1,11 @@
-# Review and verification
+# Course review
 
-## Executed checks
+24 lessons, 20 concept guides, 11 engine/metadata tests, and 99 execution checks.
 
-- 24 authored lessons with examples, solutions, unfinished starters, and quiz metadata.
-- 99 execution checks passed using native PowerShell 7.
-- 8 engine and metadata tests passed.
-- Runnable counterexamples exercise wrong boundary, filtering, scope, or failure behaviour where specified.
-- Reference examples are included in execution checks. SQL scripts share one parser between browser and native checks, including quoted semicolons, comments, and trigger bodies.
-- Metadata validation checks unique routes, fixtures, diagrams, supported runtimes, and complete external-lab labels.
+Examples, correct solutions, unfinished starters, standalone reference programs, and authored incorrect counterexamples are included in execution checks. Validators target specified learning contracts rather than proving arbitrary programs correct.
 
-## Review boundaries
+All lessons have linked guides with examples and primary reading. Guides open on separate focused pages, with a return to the lesson. Code/input/output context is preserved in the shared code editor when following a guide. Every page has a persistent Learning hub link.
 
-PowerShell examples and solutions are tested in real PowerShell 7. The website does not execute PowerShell. It lets you edit and download scripts, run them in an empty local practice folder, and compare pasted output. A matching pasted result is a practice aid, not proof that the script is correct.
+The website does not execute PowerShell. It supports editing, downloading, and comparing reported output from local PowerShell 7 practice. The native curriculum checks separately execute the authored PowerShell examples. A matching pasted result is not proof of a learner’s script.
 
-0 external-tool labs are present. Their platform examples are documented and labelled; they were not executed against real vendor services. Native/Pyodide checks cannot establish production performance, distributed guarantees, cloud permissions, or full DAX/M equivalence.
-
-Core-concept review checks the distinctions relevant to this course: PowerShell, scripting, automation, pipelines, objects, functions, files, errors. The central hub records cross-course coverage and final release status.
-
-## Shared fixes
-
-The learning engine preserves output when answering quizzes, ignores stale worker events, validates stored progress, handles cancellation, packages imported assets, and keeps local-only tool practice separate from browser execution. Progress is keyed by stable lesson IDs.
+The library review checks source links, spelling, explanation length, role coverage, stored progress, links, rendering, build assets, and publication. External administration is not claimed executed. For the final findings, native-lab scope, and release evidence, see the [central review](https://github.com/SnowWulf96/data-learning-hub/blob/main/REVIEW.md) and [coverage matrix](https://github.com/SnowWulf96/data-learning-hub/blob/main/COVERAGE.md).

@@ -2,9 +2,24 @@
   "slug": "powershell-basics",
   "lessons": 24,
   "modules": 8,
-  "nodeTests": 8,
+  "nodeTests": 11,
   "executionChecks": 99,
   "sourceHash": "754c7f316bf23f9623798f3d04a5e4da0089fa2dbdeadb28735438f68df7ffe6",
+  "fileHashes": {
+    "app.js": "dbd1f990d77a5e0a5a4d6a1e335574a8d5fae73c7fec67294179369a198060a9",
+    "concepts.js": "d8a58a3922c0013c0ef33e654ff1b5be4cb6130d390ca887d1e3efe4d55db80b",
+    "course.js": "bd05a65c3e57bc63e436089edf2ecadc7f369ccb387e57a54c03279a00bf9b4a",
+    "curriculum.js": "754c7f316bf23f9623798f3d04a5e4da0089fa2dbdeadb28735438f68df7ffe6",
+    "index.html": "89362fc4c7e5f91b2baa4a4a7bef5ed90f4e6a5d2a3887b231789f59876fe60f",
+    "learning-notes.js": "00eca98d01c1537a8068a5066de51435368c535c5f468567900ca26604cf4615",
+    "local-result.js": "3684fdafa569233bf95cfff5c848aedcafe9af5d81eba3ca2bad0f7a2668049a",
+    "progress.js": "b6b1714c8ee83c0d2babf7aecef6be4e13fdebe7a08a95b8791c438fbbe1fd7e",
+    "python-worker.js": "de9c268fc521b3c2245a0efa37fd9c192ea17f66d03912fc8a331d8cf4a8a1da",
+    "runner.js": "2b610c2105791262066fe0cfcb54d2020a8708065a77cf419fd78c7a1cf6b276",
+    "sql-runtime-cases.js": "d2233d757614b04f779dd4f131217ad7a06f9d4434c57e45170abf39696944d8",
+    "sql-runtime.js": "202ec4b09f3ebb998db7669dd2598eb3c9deb78dddb218d653beceb1d758b621",
+    "styles.css": "79c60b3327e7c8247bd95c3f3f2fe85d4493bb657b9822b3e8d682a8147a1651"
+  },
   "status": "passed",
   "runtime": "native PowerShell 7"
 }
